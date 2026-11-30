@@ -147,6 +147,7 @@ If you find our paper of this resource helpful, please consider cite:
 
 | Title & Authors & Links | Areas | Tags |
 |---|---|---|
+| ![PDF](https://img.shields.io/badge/NeurIPS-2026-1f6feb) [![Preprint](https://img.shields.io/badge/arXiv-2605.07019-b31b1b)](https://arxiv.org/abs/2605.07019) [![GitHub](https://img.shields.io/badge/GitHub-Code-white?logo=github)](https://github.com/apple-aiml-research/ml-lensvlm) <br> **LensVLM: Selective Context Expansion for Compressed Visual Representation of Text** <br> Roy Xie, Dan Friedman, Donghan Yu, Bowen Pan, Christopher Fifty, Jang-Hyun Kim, Xianzhi Du, Zhe Gan, Vivek Rathod, Bhuwan Dhingra | ![Area](https://img.shields.io/badge/Area-Image--LLM-6f42c1) | ![Cost](https://img.shields.io/badge/Cost-Post--Train-8b5e3c) ![Level](https://img.shields.io/badge/Level-Input-f59e0b) <br> ![Op](https://img.shields.io/badge/Op-Enc-2f9e44) ![Target](https://img.shields.io/badge/Target-Token-0d9488) |
 
 
 
